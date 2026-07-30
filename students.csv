@@ -1,0 +1,9 @@
+student_id,full_name,program,gpa,year_level,disciplinary_flag
+ST-101,Juan Dela Cruz,BSIT,3.85,3,False
+ST-102,Maria Clara,BSCS,3.92,4,False
+ST-103,Pedro Penduko,BSIT,2.80,2,True
+ST-104,Ana Santos,BSCS,3.65,3,False
+ST-105,Luis Manzano,BSIT,3.10,1,False
+ST-106,Elena Adarna,BSCOE,3.78,4,False
+ST-107,Jose Rizal,BSCS,4.00,4,False
+ST-108,Andres Bonifacio,BSIT,3.45,2,False

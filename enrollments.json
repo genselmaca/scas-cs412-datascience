@@ -1,0 +1,10 @@
+[
+    {"student_id": "ST-101", "course_code": "CS 412", "midterm_score": 88.5, "attendance_pct": 95.0},
+    {"student_id": "ST-102", "course_code": "CS 412", "midterm_score": 94.0, "attendance_pct": 98.0},
+    {"student_id": "ST-103", "course_code": "CS 412", "midterm_score": 65.0, "attendance_pct": 72.0},
+    {"student_id": "ST-104", "course_code": "CS 412", "midterm_score": 91.0, "attendance_pct": 92.0},
+    {"student_id": "ST-105", "course_code": "CS 412", "midterm_score": 78.0, "attendance_pct": 85.0},
+    {"student_id": "ST-106", "course_code": "CS 412", "midterm_score": 89.0, "attendance_pct": 94.0},
+    {"student_id": "ST-107", "course_code": "CS 412", "midterm_score": 99.0, "attendance_pct": 100.0},
+    {"student_id": "ST-108", "course_code": "CS 412", "midterm_score": 82.5, "attendance_pct": 88.0}
+   ]
